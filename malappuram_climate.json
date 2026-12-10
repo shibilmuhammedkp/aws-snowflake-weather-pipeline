@@ -1,0 +1,170 @@
+{
+  "location": {
+    "district": "Malappuram",
+    "state": "Kerala",
+    "country": "India",
+    "coordinates": {
+      "latitude": 11.051,
+      "longitude": 76.0711
+    },
+    "climate_classification": "Tropical Monsoon Climate (Am - Köppen)"
+  },
+  "annual_summary": {
+    "average_temperature_celsius": {
+      "min": 23.2,
+      "max": 32.1,
+      "mean": 27.6
+    },
+    "average_annual_rainfall_mm": 2952,
+    "average_humidity_percent": 78,
+    "rainy_days_per_year": 122
+  },
+  "seasons": [
+    {
+      "name": "Winter / Cool Dry Season",
+      "months": [
+        "December",
+        "January",
+        "February"
+      ],
+      "temperature_range_celsius": {
+        "min": 21.5,
+        "max": 32.5
+      },
+      "rainfall_mm": 35,
+      "humidity_percent": 68,
+      "description": "Pleasant mornings and nights with clear skies and minimal rainfall."
+    },
+    {
+      "name": "Summer / Pre-Monsoon Season",
+      "months": [
+        "March",
+        "April",
+        "May"
+      ],
+      "temperature_range_celsius": {
+        "min": 24.5,
+        "max": 34.8
+      },
+      "rainfall_mm": 320,
+      "humidity_percent": 73,
+      "description": "Hot and humid days, often accompanied by afternoon thunderstorms (Mangoshowers) in April and May."
+    },
+    {
+      "name": "South-West Monsoon (Edavappathi)",
+      "months": [
+        "June",
+        "July",
+        "August",
+        "September"
+      ],
+      "temperature_range_celsius": {
+        "min": 22.8,
+        "max": 29.5
+      },
+      "rainfall_mm": 2120,
+      "humidity_percent": 87,
+      "description": "Primary rainy season bringing heavy, continuous rainfall and lush greenery across the district."
+    },
+    {
+      "name": "North-East Monsoon (Thulavarsham)",
+      "months": [
+        "October",
+        "November"
+      ],
+      "temperature_range_celsius": {
+        "min": 22.5,
+        "max": 31.2
+      },
+      "rainfall_mm": 477,
+      "humidity_percent": 80,
+      "description": "Retreating monsoon characterized by afternoon/evening thunder showers and moderate temperatures."
+    }
+  ],
+  "monthly_averages": [
+    {
+      "month": "January",
+      "avg_high_c": 32.2,
+      "avg_low_c": 21.6,
+      "rainfall_mm": 3,
+      "humidity_percent": 65
+    },
+    {
+      "month": "February",
+      "avg_high_c": 33.1,
+      "avg_low_c": 22.4,
+      "rainfall_mm": 5,
+      "humidity_percent": 66
+    },
+    {
+      "month": "March",
+      "avg_high_c": 34.3,
+      "avg_low_c": 24.1,
+      "rainfall_mm": 18,
+      "humidity_percent": 70
+    },
+    {
+      "month": "April",
+      "avg_high_c": 34.5,
+      "avg_low_c": 25.0,
+      "rainfall_mm": 82,
+      "humidity_percent": 73
+    },
+    {
+      "month": "May",
+      "avg_high_c": 33.4,
+      "avg_low_c": 24.8,
+      "rainfall_mm": 220,
+      "humidity_percent": 77
+    },
+    {
+      "month": "June",
+      "avg_high_c": 29.6,
+      "avg_low_c": 23.3,
+      "rainfall_mm": 745,
+      "humidity_percent": 87
+    },
+    {
+      "month": "July",
+      "avg_high_c": 28.5,
+      "avg_low_c": 22.8,
+      "rainfall_mm": 760,
+      "humidity_percent": 89
+    },
+    {
+      "month": "August",
+      "avg_high_c": 28.9,
+      "avg_low_c": 22.9,
+      "rainfall_mm": 415,
+      "humidity_percent": 87
+    },
+    {
+      "month": "September",
+      "avg_high_c": 30.1,
+      "avg_low_c": 23.1,
+      "rainfall_mm": 200,
+      "humidity_percent": 84
+    },
+    {
+      "month": "October",
+      "avg_high_c": 30.8,
+      "avg_low_c": 23.2,
+      "rainfall_mm": 295,
+      "humidity_percent": 83
+    },
+    {
+      "month": "November",
+      "avg_high_c": 31.4,
+      "avg_low_c": 22.7,
+      "rainfall_mm": 182,
+      "humidity_percent": 77
+    },
+    {
+      "month": "December",
+      "avg_high_c": 31.8,
+      "avg_low_c": 21.8,
+      "rainfall_mm": 27,
+      "humidity_percent": 69
+    }
+  ]
+}
